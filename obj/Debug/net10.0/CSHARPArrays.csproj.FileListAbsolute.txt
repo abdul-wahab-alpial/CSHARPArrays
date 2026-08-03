@@ -1,0 +1,14 @@
+D:\.net\CSHARPArrays\bin\Debug\net10.0\CSHARPArrays.exe
+D:\.net\CSHARPArrays\bin\Debug\net10.0\CSHARPArrays.deps.json
+D:\.net\CSHARPArrays\bin\Debug\net10.0\CSHARPArrays.runtimeconfig.json
+D:\.net\CSHARPArrays\bin\Debug\net10.0\CSHARPArrays.dll
+D:\.net\CSHARPArrays\bin\Debug\net10.0\CSHARPArrays.pdb
+D:\.net\CSHARPArrays\obj\Debug\net10.0\CSHARPArrays.GeneratedMSBuildEditorConfig.editorconfig
+D:\.net\CSHARPArrays\obj\Debug\net10.0\CSHARPArrays.AssemblyInfoInputs.cache
+D:\.net\CSHARPArrays\obj\Debug\net10.0\CSHARPArrays.AssemblyInfo.cs
+D:\.net\CSHARPArrays\obj\Debug\net10.0\CSHARPArrays.csproj.CoreCompileInputs.cache
+D:\.net\CSHARPArrays\obj\Debug\net10.0\CSHARPArrays.dll
+D:\.net\CSHARPArrays\obj\Debug\net10.0\refint\CSHARPArrays.dll
+D:\.net\CSHARPArrays\obj\Debug\net10.0\CSHARPArrays.pdb
+D:\.net\CSHARPArrays\obj\Debug\net10.0\CSHARPArrays.genruntimeconfig.cache
+D:\.net\CSHARPArrays\obj\Debug\net10.0\ref\CSHARPArrays.dll
